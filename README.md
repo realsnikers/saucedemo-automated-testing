@@ -18,15 +18,12 @@ The tests were written using Python, Playwright and Pytest. The main goal is to 
 
 ```text
 SauceDemo_Automation/
-│
 ├── pages/
 │   ├── login_page.py
 │   └── inventory_page.py
-│
 ├── test_login.py
 ├── report.html
-├── README.md
-└── venv/
+└── README.md
 ```
 
 ## Automated Test Scenarios
